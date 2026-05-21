@@ -1,0 +1,5 @@
+Correccion de los enunciados:
+
+Enunciado 1: Mejorar la cabecera en formato .html
+
+Enunciado 2: Añadir nuevas mejoras de CSS en el archivo .css.
